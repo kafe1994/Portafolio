@@ -3,10 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio de Alejandro Javier Liendo - Desarrollador Frontend y Especialista en Automatización con 4 años de experiencia">
-    <meta name="keywords" content="desarrollador frontend, react, javascript, typescript, python, automatización, ciberseguridad">
+        <meta name="description" content="Portafolio de Alejandro Javier Liendo. Desarrollador Frontend/Full-Stack Jr. (React, TypeScript) y seguridad móvil Android. Córdoba, Argentina.">
+    <meta property="og:title" content="Alejandro Javier Liendo - Desarrollador Frontend/Full-Stack Jr. | Seguridad Android">
+    <meta property="og:description" content="Desarrollo web (React, TypeScript, Python) y práctica en seguridad móvil Android. Proyectos: FlowDoc y Daytona Motos.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kafe1994.github.io/Portafolio/">
+    <meta name="keywords" content="desarrollador frontend, full stack junior, react, typescript, python, pentesting android, seguridad movil, frida, objection, cordoba argentina">
     <meta name="author" content="Alejandro Javier Liendo">
-    <title>Alejandro Javier Liendo - Desarrollador Frontend & Especialista en Automatización</title>
+    <title>Alejandro Javier Liendo - Desarrollador Frontend/Full-Stack Jr. | Seguridad Android</title>
     
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -1047,61 +1051,7 @@
           font-weight: 500;
         }
 
-        /* WhatsApp Button - Modern Theme */
-        .whatsapp-btn {
-          position: fixed;
-          bottom: 30px;
-          right: 30px;
-          width: 60px;
-          height: 60px;
-          background: #25D366;
-          border: 2px solid #128C7E;
-          border-radius: 50%;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          color: white;
-          font-size: 24px;
-          text-decoration: none;
-          box-shadow: var(--shadow-lg);
-          transition: all var(--transition-normal);
-          z-index: 1000;
-        }
-
-        .whatsapp-btn:hover {
-          background: #128C7E;
-          border-color: #075E54;
-          transform: scale(1.1) translateY(-2px);
-          box-shadow: var(--shadow-2xl);
-        }
-
-        /* Fiverr Button - Modern Theme */
-        .fiverr-btn {
-          position: fixed;
-          bottom: 100px;
-          right: 30px;
-          width: 60px;
-          height: 60px;
-          background: #1DBF73;
-          border: 2px solid #1DAF63;
-          border-radius: 50%;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          color: white;
-          font-size: 24px;
-          text-decoration: none;
-          box-shadow: var(--shadow-lg);
-          transition: all var(--transition-normal);
-          z-index: 1000;
-        }
-
-        .fiverr-btn:hover {
-          background: #1DAF63;
-          border-color: #19A95A;
-          transform: scale(1.1) translateY(-2px);
-          box-shadow: var(--shadow-2xl);
-        }
+        
 
         /* Scroll to top - Modern Theme */
         .scroll-top {
@@ -1241,26 +1191,11 @@
             width: 150px;
             height: 150px;
           }
-
-          .whatsapp-btn {
-            bottom: 20px;
-            right: 20px;
-            width: 50px;
-            height: 50px;
-          }
-
-          .scroll-top {
+            .scroll-top {
             bottom: 170px;
             right: 20px;
           }
-          
-          .fiverr-btn {
-            bottom: 100px;
-            right: 20px;
-            width: 50px;
-            height: 50px;
-          }
-        }
+            }
 
         /* Header/Navbar */
         .header {
@@ -1403,44 +1338,48 @@
     <section id="hero">
         <div class="container">
             <div class="hero-content">
-                <div class="hero-greeting">Hola, soy</div>
+                <div class="hero-greeting" id="hero-greeting">Hola, soy</div>
                 
-                <div class="profile-image">
-                    <img src="assets/images/profile-photo.jpg" alt="Alejandro Javier Liendo">
+                <div class="hero-avatar">
+                    <img src="assets/images/profile-photo.jpg" alt="Alejandro Javier Liendo - Foto de perfil">
                 </div>
                 
-                <h1 class="hero-name">Alejandro Javier Liendo</h1>
+                <h1 class="hero-name" id="hero-name">Alejandro Javier Liendo</h1>
                 
                 <div class="hero-title">
-                    <span id="animated-role">Desarrollador Frontend</span>
-                    <span id="typing-cursor">|</span>
+                    <span class="typing-text" id="typing-text">Desarrollador Frontend/Full-Stack Jr.</span>
                 </div>
                 
-                <p class="hero-subtitle">4 años creando soluciones digitales eficientes, seguras y automatizadas</p>
+                <p class="hero-subtitle" id="hero-subtitle">React, TypeScript y Python. Seguridad móvil Android. Córdoba, Argentina.</p>
                 
-                <p class="hero-description">
-                    Soy un desarrollador autodidacta de 31 años de Córdoba, Argentina. Me especializo en crear experiencias web excepcionales combinando frontend moderno, automatización inteligente y conciencia de seguridad.
+                <p class="hero-description" id="hero-description">
+                    Desarrollador autodidacta con 7 años construyendo proyectos. Me enfoco en crear aplicaciones web claras y útiles, y también practico seguridad móvil (Android) y análisis de tráfico en entornos controlados. Uso IA como copiloto, siempre revisando cada decisión técnica.
                 </p>
                 
                 <div class="hero-cta">
-                    <a href="#projects" class="btn btn-primary">Ver Mis Proyectos</a>
-                    <button class="btn btn-outline" onclick="downloadCV()">Descargar CV</button>
+                    <a href="#projects" class="btn btn-primary" id="cta-projects">Ver proyectos</a>
+                    <a href="https://github.com/kafe1994" class="btn btn-outline" id="cta-github" target="_blank" rel="noopener noreferrer">Ver GitHub</a>
                 </div>
                 
                 <div class="hero-social">
-                    <a href="#" class="social-link" onclick="showUnavailableAlert('GitHub')" title="GitHub">
+                    <a href="https://github.com/kafe1994" class="social-link" title="GitHub" target="_blank" rel="noopener noreferrer">
                         <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
                             <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                         </svg>
                     </a>
-                    <a href="https://ar.linkedin.com/in/alejandro-liendo-17439427a" class="social-link" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+                    <a href="https://www.linkedin.com/in/alejandroliendo1994/" class="social-link" title="LinkedIn" target="_blank" rel="noopener noreferrer">
                         <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
                             <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                         </svg>
                     </a>
-                    <a href="/cdn-cgi/l/email-protection#b5d3d3c7dadbc1d0dbd19bd8d4c6c1d0c7f5d2d8d4dcd99bd6dad8" class="social-link" title="Email">
+                    <a href="https://t.me/kafedev" class="social-link" title="Telegram" target="_blank" rel="noopener noreferrer">
                         <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:liendoalejandro94@gmail.com" class="social-link" title="Email">
+                        <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-.904.732-1.636 1.636-1.636h.91L12 10.09l9.455-6.269h.909c.904 0 1.636.732 1.636 1.636z"/>
                         </svg>
                     </a>
                 </div>
@@ -1452,33 +1391,33 @@
     <section id="about" class="animate-on-scroll">
         <div class="container">
             <div class="section-header">
-                <div class="section-tag">Portafolio</div>
-                <h2 class="section-title">Sobre Mí</h2>
-                <p class="section-subtitle">Conoce mi historia y pasión por la tecnología</p>
+                <div class="section-tag" id="about-tag">Sobre mí</div>
+                <h2 class="section-title" id="about-title">Cómo trabajo</h2>
+                <p class="section-subtitle" id="about-subtitle">Desarrollo web y seguridad móvil, con aprendizaje constante y enfoque práctico.</p>
             </div>
             
             <div class="about-content">
                 <div class="about-personal">
-                    <div class="about-avatar">👨‍💻</div>
+                    <div class="about-avatar">AJL</div>
                     <div class="about-info">
                         <h3>Alejandro Javier Liendo</h3>
-                        <p id="about-role">Desarrollador Frontend & Especialista en Automatización</p>
-                        <p id="about-location">📍 Córdoba, Argentina</p>
-                        <p id="about-age">📅 31 años</p>
-                        <p id="about-experience">💻 4+ años experiencia</p>
+                        <p id="about-role">Desarrollador Frontend/Full-Stack Jr. | Pentesting Android</p>
+                        <p id="about-location">📍 Pilar, Córdoba, Argentina</p>
+                        <p id="about-age">💬 Telegram: @kafedev</p>
+                        <p id="about-experience">🛠️ 7 años aprendiendo y construyendo proyectos</p>
                     </div>
                 </div>
                 
                 <div class="about-description">
-                    <p id="about-story-1">Soy Alejandro, un desarrollador frontend de 31 años ubicado en Córdoba, Argentina. Mi recorrido en el mundo de la tecnología comenzó como una curiosidad que rápidamente se transformó en una pasión desbordante.</p>
+                    <p id="about-story-1">Soy desarrollador autodidacta de Córdoba, Argentina. Empecé en la pandemia con el desarrollo web y, con el tiempo, fui sumando backend, automatización con Python y seguridad. Me gusta entender cómo funcionan las cosas por dentro, no solo que "anden".</p>
                     
-                    <p id="about-story-2">Con 4 años de experiencia en desarrollo frontend, me he especializado en crear interfaces de usuario modernas, intuitivas y responsivas. Mi enfoque autodidacta me ha permitido mantenerme actualizado con las últimas tendencias y tecnologías del mercado.</p>
+                    <p id="about-story-2">Hoy trabajo principalmente con React, Vite, JavaScript y TypeScript. También tengo experiencia usando Supabase como base de datos en proyectos propios. En seguridad me enfoco sobre todo en Android y redes: análisis de tráfico, pruebas controladas tipo MITM y revisión de apps con herramientas como Frida u Objection.</p>
                     
-                    <p id="about-story-3">Lo que me distingue es mi capacidad para combinar múltiples disciplinas: desarrollo frontend, automatización con Python, y conocimientos de ciberseguridad. Esta combinación única me permite crear soluciones integrales que van más allá del diseño visual.</p>
+                    <p id="about-story-3">Uso IA (OpenCode y DeepSeek) como copiloto en mi flujo de trabajo. Me ayuda a avanzar más rápido, pero no delego el criterio: reviso el código, pruebo y corrijo lo que no tiene sentido. Busco un equipo o clientes donde se valore la constancia y el trabajo bien hecho.</p>
                     
                     <div class="about-highlight">
-                        <h4 id="about-highlight-title">💡 Mi Enfoque Único</h4>
-                        <p id="about-highlight-text">Combino frontend moderno con automatización inteligente y conciencia de seguridad para crear soluciones integrales que superan las expectativas.</p>
+                        <h4 id="about-highlight-title">Mi enfoque</h4>
+                        <p id="about-highlight-text">Desarrollo claro + criterio de seguridad. Construyo, pruebo y reviso. La IA potencia mi ritmo, pero la responsabilidad técnica la pongo yo.</p>
                     </div>
                 </div>
             </div>
@@ -1489,185 +1428,106 @@
     <section id="skills" class="animate-on-scroll">
         <div class="container">
             <div class="section-header">
-                <div class="section-tag">Experiencia</div>
-                <h2 class="section-title">Habilidades Técnicas</h2>
-                <p class="section-subtitle">Tecnologías y herramientas que domino</p>
+                <div class="section-tag" id="skills-tag">Habilidades</div>
+                <h2 class="section-title" id="skills-title">Tecnologías y práctica</h2>
+                <p class="section-subtitle" id="skills-subtitle">Herramientas que uso en proyectos reales y en práctica de seguridad.</p>
             </div>
             
             <div class="skills-grid">
-                <!-- Frontend Skills -->
                 <div class="skill-category">
-                    <h3 id="frontend-skill-title">Frontend</h3>
-                    
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <img src="assets/images/skills/react.png" alt="React">
-                            </div>
-                            <div class="skill-info">
-                                <h4>React</h4>
-                                <span class="skill-level">Intermedio - 80%</span>
-                            </div>
+                    <h3>
+                        <div class="skill-category-icon">
+                            <img src="assets/images/javascript-logo_0.png" alt="Frontend" />
                         </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 80%"></div>
-                        </div>
-                        <p class="skill-description">Componentes funcionales, hooks, contexto, enrutamiento</p>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <img src="assets/images/skills/javascript.png" alt="JavaScript">
-                            </div>
-                            <div class="skill-info">
-                                <h4>JavaScript ES6+</h4>
-                                <span class="skill-level">Intermedio - 75%</span>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 75%"></div>
-                        </div>
-                        <p class="skill-description">Async/await, módulos, clases, destructuración</p>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <img src="assets/images/skills/typescript.png" alt="TypeScript">
-                            </div>
-                            <div class="skill-info">
-                                <h4>TypeScript</h4>
-                                <span class="skill-level">Intermedio - 70%</span>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 70%"></div>
-                        </div>
-                        <p class="skill-description">Tipos, interfaces, genéricos, decoradores</p>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <img src="assets/images/skills/css.png" alt="CSS">
-                            </div>
-                            <div class="skill-info">
-                                <h4>CSS3 & SASS</h4>
-                                <span class="skill-level">Experto - 95%</span>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 95%"></div>
-                        </div>
-                        <p class="skill-description">Flexbox, Grid, animaciones, preprocesadores</p>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <img src="assets/images/skills/html.png" alt="HTML">
-                            </div>
-                            <div class="skill-info">
-                                <h4>HTML5</h4>
-                                <span class="skill-level">Experto - 95%</span>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 95%"></div>
-                        </div>
-                        <p class="skill-description">Marcado semántico, accesibilidad, SEO</p>
-                    </div>
+                        <span id="skills-frontend">Frontend</span>
+                    </h3>
+                    <ul class="skill-list">
+                        <li class="skill-item">
+                            <span class="skill-name">
+                                <img src="assets/images/react-logo_0.png" alt="React" class="skill-icon" />
+                                React / Vite
+                            </span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 82%;"></div></div>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">
+                                <img src="assets/images/typescript-logo_1.png" alt="TypeScript" class="skill-icon" />
+                                TypeScript / JavaScript
+                            </span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">
+                                <img src="assets/images/html-logo_3.png" alt="HTML CSS" class="skill-icon" />
+                                HTML / CSS
+                            </span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+                        </li>
+                    </ul>
                 </div>
                 
-                <!-- Backend Skills -->
                 <div class="skill-category">
-                    <h3 id="backend-skill-title">Backend & Automatización</h3>
-                    
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <img src="assets/images/skills/python.png" alt="Python">
-                            </div>
-                            <div class="skill-info">
-                                <h4>Python</h4>
-                                <span class="skill-level">Intermedio - 78%</span>
-                            </div>
+                    <h3>
+                        <div class="skill-category-icon">
+                            <img src="assets/images/python-logo_0.png" alt="Backend" />
                         </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 78%"></div>
-                        </div>
-                        <p class="skill-description">Django, Flask, análisis de datos, scripting</p>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <img src="assets/images/skills/nodejs.png" alt="Node.js">
-                            </div>
-                            <div class="skill-info">
-                                <h4>Node.js</h4>
-                                <span class="skill-level">Intermedio - 72%</span>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 72%"></div>
-                        </div>
-                        <p class="skill-description">Express, APIs REST, aplicaciones en tiempo real</p>
-                    </div>
+                        <span id="skills-backend">Backend y Automatización</span>
+                    </h3>
+                    <ul class="skill-list">
+                        <li class="skill-item">
+                            <span class="skill-name">
+                                <img src="assets/images/python-logo_0.png" alt="Python" class="skill-icon" />
+                                Python (scripts / automatización)
+                            </span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">
+                                <img src="assets/images/nodejs-logo_0.png" alt="Node" class="skill-icon" />
+                                Node.js (bases)
+                            </span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 55%;"></div></div>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">
+                                <img src="assets/images/design-icon_2.jpg" alt="Supabase" class="skill-icon" style="border-radius:4px;" />
+                                Supabase (bases de datos)
+                            </span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 60%;"></div></div>
+                        </li>
+                    </ul>
                 </div>
                 
-                <!-- Security & Design -->
                 <div class="skill-category">
-                    <h3 id="security-skill-title">Seguridad & Diseño</h3>
-                    
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <img src="assets/images/skills/security.png" alt="Cybersecurity">
-                            </div>
-                            <div class="skill-info">
-                                <h4>Ciberseguridad</h4>
-                                <span class="skill-level">Intermedio - 80%</span>
-                            </div>
+                    <h3>
+                        <div class="skill-category-icon">
+                            <img src="assets/images/security-icon_2.png" alt="Security" />
                         </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 80%"></div>
-                        </div>
-                        <p class="skill-description">Ataques MITM, OWASP, codificación segura</p>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <img src="assets/images/skills/design.png" alt="UI/UX Design">
-                            </div>
-                            <div class="skill-info">
-                                <h4>Diseño UI/UX</h4>
-                                <span class="skill-level">Intermedio - 75%</span>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 75%"></div>
-                        </div>
-                        <p class="skill-description">Investigación de usuarios, wireframes, prototipado</p>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <img src="assets/images/skills/github.png" alt="Git">
-                            </div>
-                            <div class="skill-info">
-                                <h4>Git & GitHub</h4>
-                                <span class="skill-level">Intermedio - 85%</span>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%"></div>
-                        </div>
-                        <p class="skill-description">Control de versiones, CI/CD, flujos de colaboración</p>
-                    </div>
+                        <span id="skills-security">Seguridad móvil y redes</span>
+                    </h3>
+                    <ul class="skill-list">
+                        <li class="skill-item">
+                            <span class="skill-name">
+                                <img src="assets/images/security-icon_2.png" alt="Android" class="skill-icon" />
+                                Android (Frida / Objection)
+                            </span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 70%;"></div></div>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">
+                                <img src="assets/images/design-icon_2.jpg" alt="MITM" class="skill-icon" style="border-radius:4px;" />
+                                Análisis de tráfico / MITM (controlado)
+                            </span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 72%;"></div></div>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">
+                                <img src="assets/images/github-logo_6.png" alt="AI tools" class="skill-icon" style="background:#fff;border-radius:4px;" />
+                                IA local como copiloto (OpenCode/DeepSeek)
+                            </span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -1677,110 +1537,64 @@
     <section id="projects" class="animate-on-scroll">
         <div class="container">
             <div class="section-header">
-                <div class="section-tag">Portafolio</div>
-                <h2 class="section-title">Mis Proyectos</h2>
-                <p class="section-subtitle">Proyectos finalizados y trabajos para clientes</p>
+                <div class="section-tag" id="projects-tag">Proyectos</div>
+                <h2 class="section-title" id="projects-title">Trabajo seleccionado</h2>
+                <p class="section-subtitle" id="projects-subtitle">Proyectos reales: una app en desarrollo y una web entregada a un cliente.</p>
             </div>
             
             <div class="projects-grid">
-                <!-- Seedvault - Bitcoin Mining Simulator -->
-                <div class="project-card completed">
-                    <div class="project-image">
-                        <img src="assets/images/projects/seedvault-miniatura.svg" alt="Seedvault - Bitcoin Mining Simulator" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <div class="project-header">
-                            <div>
-                                <h3 class="project-title">Seedvault</h3>
-                                <p class="project-description">Simulador educativo de minería de Bitcoin con interfaz moderna e interactiva. Permite a los usuarios experimentar con conceptos de minería criptográfica, gestión de recursos y estrategias de inversión en un entorno seguro y controlado.</p>
-                            </div>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">React</span>
-                            <span class="tech-tag">Node.js</span>
-                            <span class="tech-tag">TypeScript</span>
-                            <span class="tech-tag">Crypto</span>
-                            <span class="tech-tag">Vite</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://seedvault.pages.dev" target="_blank" class="btn btn-primary">Ver Sitio</a>
-                            <span class="badge completed">Proyecto Terminado</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- AIMSATS - Bitcoin Earning Game -->
-                <div class="project-card completed">
-                    <div class="project-image">
-                        <img src="assets/images/projects/aimsats-miniatura.svg" alt="AIMSATS - Bitcoin Earning Game App" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <div class="project-header">
-                            <div>
-                                <h3 class="project-title">AIMSATS</h3>
-                                <p class="project-description">Aplicación play-to-earn que permite a los usuarios ganar Bitcoin jugando minijuegos innovadores. Implementa el Neural Link Protocol y está asegurada por Lightning Network para transacciones rápidas y seguras con recompensas en satoshis.</p>
-                            </div>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">React</span>
-                            <span class="tech-tag">Lightning Network</span>
-                            <span class="tech-tag">Node.js</span>
-                            <span class="tech-tag">Bitcoin</span>
-                            <span class="tech-tag">Vite</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://aimsats.pages.dev" target="_blank" class="btn btn-primary">Ver Sitio</a>
-                            <span class="badge completed">Proyecto Terminado</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Veterinaria - Clínica Veterinaria -->
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="assets/images/projects/veterinaria-miniatura.jpg" alt="Veterinaria - Clínica Veterinaria" loading="lazy">
+                        <img src="assets/images/projects/seedvault-miniatura.svg" alt="FlowDoc - Gestión clínica" loading="lazy">
                     </div>
                     <div class="project-content">
-                        <div class="project-header">
-                            <div>
-                                <h3 class="project-title">Clínica Veterinaria</h3>
-                                <p class="project-description">Sitio web profesional para clínica veterinaria con diseño moderno y amigable. Incluye servicios veterinarios, información de contacto, horarios de atención y galería de instalaciones.</p>
-                            </div>
-                        </div>
+                        <h3 class="project-title" id="project-flowdoc-title">FlowDoc — Gestión para salud mental</h3>
+                        <p class="project-description" id="project-flowdoc-desc">Aplicación web para gestión clínica, desarrollada por mí. Incluye asistencia al profesional con IA en modo local y manejo de datos con cifrado en la base de datos. Construida con React, Vite, TypeScript y Tailwind. Proyecto en desarrollo (repo privado).</p>
                         <div class="project-tech">
-                            <span class="tech-tag">HTML5</span>
-                            <span class="tech-tag">CSS3</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Healthcare</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Vite</span>
+                            <span class="tech-tag">Tailwind</span>
+                            <span class="tech-tag">IA local</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://veterinaria-9nr.pages.dev" target="_blank" class="btn btn-primary">Ver Demo</a>
-                            <span class="badge">En Producción</span>
+                            <a href="https://github.com/kafe1994" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <span id="project-private">Repo privado</span>
+                                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                                </svg>
+                            </a>
+                            <span class="project-link" id="project-flowdoc-status">En desarrollo</span>
                         </div>
                     </div>
                 </div>
-                
-                <!-- Proyecto Terminado para Cliente -->
-                <div class="project-card completed">
+
+                <div class="project-card">
                     <div class="project-image">
-                        <img src="assets/images/projects/daytona-miniatura.jpg" alt="Daytona Motos - Concesionaria" loading="lazy">
+                        <img src="assets/images/projects/daytona-miniatura.jpg" alt="Daytona Motos - Sitio web" loading="lazy">
                     </div>
                     <div class="project-content">
-                        <div class="project-header">
-                            <div>
-                                <h3 class="project-title">Daytona Motos - Concesionaria</h3>
-                                <p class="project-description">Sitio web completo para concesionaria de motocicletas desarrollado con JavaScript, CSS y HTML puro. Incluye catálogo de motos, información de servicios y formulario de contacto.</p>
-                            </div>
-                        </div>
+                        <h3 class="project-title" id="project-daytona-title">Daytona Motos — Web para cliente real</h3>
+                        <p class="project-description" id="project-daytona-desc">Mi primera página web entregada para un negocio real (concesionaria de motos en Córdoba). La desarrollé a partir de lo que necesitaban los dueños: catálogo, secciones claras y contacto directo. Sitio estático con HTML, CSS y JavaScript.</p>
                         <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
                             <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">CSS3</span>
-                            <span class="tech-tag">HTML5</span>
-                            <span class="tech-tag">Client Work</span>
+                            <span class="tech-tag">Responsive</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://www.daytonamotos.online" target="_blank" class="btn btn-primary">Ver Sitio</a>
-                            <span class="badge completed">Proyecto Terminado</span>
+                            <a href="https://daytonamotos.online" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <span id="project-view-site">Ver sitio</span>
+                                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                                </svg>
+                            </a>
+                            <a href="https://github.com/kafe1994/daytona-pagina" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <span>Repo público</span>
+                                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                                </svg>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -1792,37 +1606,34 @@
     <section id="contact" class="animate-on-scroll">
         <div class="container">
             <div class="section-header">
-                <div class="section-tag">Ponte en Contacto</div>
-                <h2 class="section-title">Contacto</h2>
-                <p class="section-subtitle">¿Tienes un proyecto en mente? Hablemos</p>
+                <div class="section-tag" id="contact-tag">Contacto</div>
+                <h2 class="section-title" id="contact-title">Hablemos</h2>
+                <p class="section-subtitle" id="contact-subtitle">Si buscás a alguien constante para desarrollo web o seguridad móvil Android, escribime.</p>
             </div>
             
             <div class="contact-content">
                 <div class="contact-form">
-                    <h3>Envíame un Mensaje</h3>
-                    <p>Completa el formulario y te responderé lo antes posible</p>
-                    
-                    <div id="form-messages"></div>
+                    <h3 id="contact-form-title">Enviame un mensaje</h3>
+                    <p id="contact-form-subtitle">Te respondo por correo o Telegram.</p>
                     
                     <form id="contactForm">
                         <div class="form-group">
-                            <label for="name">Nombre</label>
-                            <input type="text" id="name" name="name" required>
+                            <label for="name" class="form-label" id="form-name-label">Nombre</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
                         </div>
                         
                         <div class="form-group">
-                            <label for="subject">Asunto</label>
-                            <input type="text" id="subject" name="subject" required>
+                            <label for="subject" class="form-label" id="form-subject-label">Asunto</label>
+                            <input type="text" id="subject" name="subject" class="form-input" required>
                         </div>
                         
                         <div class="form-group">
-                            <label for="message">Mensaje</label>
-                            <textarea id="message" name="message" rows="6" required></textarea>
+                            <label for="message" class="form-label" id="form-message-label">Mensaje</label>
+                            <textarea id="message" name="message" class="form-input form-textarea" required></textarea>
                         </div>
                         
-                        <button type="submit" class="btn btn-primary">
-                            <span id="submit-text">Enviar Mensaje</span>
-                            <div id="submit-loading" class="loading" style="display: none;"></div>
+                        <button type="submit" class="btn btn-primary" id="form-send-btn" style="width: 100%;">
+                            Enviar mensaje
                         </button>
                     </form>
                 </div>
@@ -1831,13 +1642,39 @@
                     <div class="contact-item">
                         <div class="contact-icon">
                             <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
                             </svg>
                         </div>
                         <div class="contact-details">
-                            <h4 id="whatsapp-title">WhatsApp</h4>
-                            <a href="https://wa.me/5493572597714" target="_blank">+54 3572 597714</a>
-                            <p id="whatsapp-desc">Respuesta inmediata</p>
+                            <h4 id="telegram-title">Telegram</h4>
+                            <a href="https://t.me/kafedev" target="_blank" rel="noopener noreferrer">@kafedev</a>
+                            <p id="telegram-desc">+54 351 375 7818</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-.904.732-1.636 1.636-1.636h.91L12 10.09l9.455-6.269h.909c.904 0 1.636.732 1.636 1.636z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4 id="email-title">Correo</h4>
+                            <a href="mailto:liendoalejandro94@gmail.com">liendoalejandro94@gmail.com</a>
+                            <p id="email-desc">Respuesta por email</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4 id="linkedin-title">LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/alejandroliendo1994/" target="_blank" rel="noopener noreferrer">/in/alejandroliendo1994</a>
+                            <p id="linkedin-desc">Perfil profesional</p>
                         </div>
                     </div>
                 </div>
@@ -1845,679 +1682,307 @@
         </div>
     </section>
 
-    <!-- WhatsApp Button -->
-    <a href="https://wa.me/5493572597714" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
-        <img src="assets/images/whatsapp-button_0.jpg" alt="WhatsApp" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
-    </a>
-
-    <!-- Fiverr Button -->
-    <a href="https://es.fiverr.com/s/LdYpGGA" class="fiverr-btn" target="_blank" rel="noopener noreferrer" title="My Fiverr Services">
-        <img src="assets/images/fiverr.png" alt="Fiverr" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+    <!-- Telegram Floating Button -->
+    <a href="https://t.me/kafedev" class="telegram-float" target="_blank" rel="noopener noreferrer" title="Telegram" aria-label="Contactar por Telegram">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+        </svg>
     </a>
     
     <!-- Scroll to Top Button -->
-    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">
-        ↑
-    </button>
+    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">↑</button>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    <script>
         // Language Support with Roles
         const translations = {
             es: {
                 greeting: 'Hola, soy',
                 name: 'Alejandro Javier Liendo',
-                subtitle: '4 años creando soluciones digitales eficientes, seguras y automatizadas',
-                description: 'Soy un desarrollador autodidacta de 31 años de Córdoba, Argentina. Me especializo en crear experiencias web excepcionales combinando frontend moderno, automatización inteligente y conciencia de seguridad.',
-                cta1: 'Ver Mis Proyectos',
-                cta2: 'Descargar CV',
-                aboutTitle: 'Sobre Mí',
-                aboutSubtitle: 'Conoce mi historia y pasión por la tecnología',
-                aboutRole: 'Desarrollador Frontend & Especialista en Automatización',
-                aboutLocation: 'Córdoba, Argentina',
-                aboutAge: '31 años',
-                aboutExperience: '4+ años experiencia',
-                aboutStory1: 'Soy Alejandro, un desarrollador frontend de 31 años ubicado en Córdoba, Argentina. Mi recorrido en el mundo de la tecnología comenzó como una curiosidad que rápidamente se transformó en una pasión desbordante.',
-                aboutStory2: 'Con 4 años de experiencia en desarrollo frontend, me he especializado en crear interfaces de usuario modernas, intuitivas y responsivas. Mi enfoque autodidacta me ha permitido mantenerme actualizado con las últimas tendencias y tecnologías del mercado.',
-                aboutStory3: 'Lo que me distingue es mi capacidad para combinar múltiples disciplinas: desarrollo frontend, automatización con Python, y conocimientos de ciberseguridad. Esta combinación única me permite crear soluciones integrales que van más allá del diseño visual.',
-                aboutHighlight: 'Mi Enfoque Único',
-                aboutHighlightText: 'Combino frontend moderno con automatización inteligente y conciencia de seguridad para crear soluciones integrales que superan las expectativas.',
-                skillsTitle: 'Habilidades Técnicas',
-                skillsSubtitle: 'Tecnologías y herramientas que domino',
-                projectsTitle: 'Mis Proyectos',
-                projectsSubtitle: 'Proyectos finalizados y trabajos para clientes',
-                // Project translations
-                projectSeedvaultTitle: 'Seedvault',
-                projectSeedvaultDesc: 'Simulador educativo de minería de Bitcoin con interfaz moderna e interactiva. Permite a los usuarios experimentar con conceptos de minería criptográfica, gestión de recursos y estrategias de inversión en un entorno seguro y controlado.',
-                projectAimsatsTitle: 'AIMSATS',
-                projectAimsatsDesc: 'Aplicación play-to-earn que permite a los usuarios ganar Bitcoin jugando minijuegos innovadores. Implementa el Neural Link Protocol y está asegurada por Lightning Network para transacciones rápidas y seguras con recompensas en satoshis.',
-                projectVeterinariaTitle: 'Clínica Veterinaria',
-                projectVeterinariaDesc: 'Sitio web profesional para clínica veterinaria con diseño moderno y amigable. Incluye servicios veterinarios, información de contacto, horarios de atención y galería de instalaciones.',
-                projectDaytonaTitle: 'Daytona Motos - Concesionaria',
-                projectDaytonaDesc: 'Sitio web completo para concesionaria de motocicletas desarrollado con JavaScript, CSS y HTML puro. Incluye catálogo de motos, información de servicios y formulario de contacto.',
-                projectViewDemo: 'Ver Demo',
-                projectViewSite: 'Ver Sitio',
-                projectInProduction: 'En Producción',
-                projectCompleted: 'Proyecto Terminado',
-                contactTitle: 'Contacto',
-                contactSubtitle: '¿Tienes un proyecto en mente? Hablemos',
-                contactFormTitle: 'Envíame un Mensaje',
-                contactFormSubtitle: 'Completa el formulario y te responderé lo antes posible',
+                subtitle: 'React, TypeScript y Python. Seguridad móvil Android. Córdoba, Argentina.',
+                description: 'Desarrollador autodidacta con 7 años construyendo proyectos. Me enfoco en crear aplicaciones web claras y útiles, y también practico seguridad móvil (Android) y análisis de tráfico en entornos controlados. Uso IA como copiloto, siempre revisando cada decisión técnica.',
+                cta1: 'Ver proyectos',
+                cta2: 'Ver GitHub',
+                aboutTag: 'Sobre mí',
+                aboutTitle: 'Cómo trabajo',
+                aboutSubtitle: 'Desarrollo web y seguridad móvil, con aprendizaje constante y enfoque práctico.',
+                aboutRole: 'Desarrollador Frontend/Full-Stack Jr. | Pentesting Android',
+                aboutLocation: '📍 Pilar, Córdoba, Argentina',
+                aboutAge: '💬 Telegram: @kafedev',
+                aboutExperience: '🛠️ 7 años aprendiendo y construyendo proyectos',
+                aboutStory1: 'Soy desarrollador autodidacta de Córdoba, Argentina. Empecé en la pandemia con el desarrollo web y, con el tiempo, fui sumando backend, automatización con Python y seguridad. Me gusta entender cómo funcionan las cosas por dentro, no solo que "anden".',
+                aboutStory2: 'Hoy trabajo principalmente con React, Vite, JavaScript y TypeScript. También tengo experiencia usando Supabase como base de datos en proyectos propios. En seguridad me enfoco sobre todo en Android y redes: análisis de tráfico, pruebas controladas tipo MITM y revisión de apps con herramientas como Frida u Objection.',
+                aboutStory3: 'Uso IA (OpenCode y DeepSeek) como copiloto en mi flujo de trabajo. Me ayuda a avanzar más rápido, pero no delego el criterio: reviso el código, pruebo y corrijo lo que no tiene sentido. Busco un equipo o clientes donde se valore la constancia y el trabajo bien hecho.',
+                aboutHighlight: 'Mi enfoque',
+                aboutHighlightText: 'Desarrollo claro + criterio de seguridad. Construyo, pruebo y reviso. La IA potencia mi ritmo, pero la responsabilidad técnica la pongo yo.',
+                skillsTag: 'Habilidades',
+                skillsTitle: 'Tecnologías y práctica',
+                skillsSubtitle: 'Herramientas que uso en proyectos reales y en práctica de seguridad.',
+                skillsFrontend: 'Frontend',
+                skillsBackend: 'Backend y Automatización',
+                skillsSecurity: 'Seguridad móvil y redes',
+                projectsTag: 'Proyectos',
+                projectsTitle: 'Trabajo seleccionado',
+                projectsSubtitle: 'Proyectos reales: una app en desarrollo y una web entregada a un cliente.',
+                projectFlowdocTitle: 'FlowDoc — Gestión para salud mental',
+                projectFlowdocDesc: 'Aplicación web para gestión clínica, desarrollada por mí. Incluye asistencia al profesional con IA en modo local y manejo de datos con cifrado en la base de datos. Construida con React, Vite, TypeScript y Tailwind. Proyecto en desarrollo (repo privado).',
+                projectFlowdocStatus: 'En desarrollo',
+                projectPrivate: 'Repo privado',
+                projectDaytonaTitle: 'Daytona Motos — Web para cliente real',
+                projectDaytonaDesc: 'Mi primera página web entregada para un negocio real (concesionaria de motos en Córdoba). La desarrollé a partir de lo que necesitaban los dueños: catálogo, secciones claras y contacto directo. Sitio estático con HTML, CSS y JavaScript.',
+                projectViewSite: 'Ver sitio',
+                contactTag: 'Contacto',
+                contactTitle: 'Hablemos',
+                contactSubtitle: 'Si buscás a alguien constante para desarrollo web o seguridad móvil Android, escribime.',
+                contactFormTitle: 'Enviame un mensaje',
+                contactFormSubtitle: 'Te respondo por correo o Telegram.',
                 formName: 'Nombre',
                 formSubject: 'Asunto',
                 formMessage: 'Mensaje',
-                formSend: 'Enviar Mensaje',
-                whatsapp: 'WhatsApp',
-                whatsappNumber: '+54 3572 408 928',
-                whatsappDesc: 'Respuesta inmediata',
-                sectionTagPortfolio: 'Portafolio',
-                sectionTagExpertise: 'Experiencia',
-                sectionTagGetInTouch: 'Ponte en Contacto',
-                viewDemo: 'Ver Demo',
-                viewCode: 'Ver Demo',
-                frontendTitle: 'Frontend',
-                backendTitle: 'Backend & Automatización',
-                securityTitle: 'Seguridad & Diseño',
-                // Animated roles
+                formSend: 'Enviar mensaje',
+                telegramTitle: 'Telegram',
+                telegramDesc: '+54 351 375 7818',
+                emailTitle: 'Correo',
+                emailDesc: 'Respuesta por email',
+                linkedinTitle: 'LinkedIn',
+                linkedinDesc: 'Perfil profesional',
                 roles: [
-                    'Desarrollador Frontend',
-                    'Especialista en React',
-                    'Experto en Automatización',
-                    'Desarrollador Consciente de Seguridad',
-                    'Entusiasta de Python',
-                    'Diseñador UI/UX'
+                    'Desarrollador Frontend/Full-Stack Jr.',
+                    'React · TypeScript · Vite',
+                    'Pentesting Android (en práctica)',
+                    'Automatización con Python',
+                    'IA como copiloto, criterio propio'
                 ]
             },
             en: {
-                greeting: 'Hello, I am',
+                greeting: "Hi, I'm",
                 name: 'Alejandro Javier Liendo',
-                subtitle: '4 years creating efficient, secure and automated digital solutions',
-                description: 'I am a self-taught developer, 31 years old, from Córdoba, Argentina. I specialize in creating exceptional web experiences combining modern frontend, intelligent automation and security awareness.',
-                cta1: 'View My Projects',
-                cta2: 'Download CV',
-                aboutTitle: 'About Me',
-                aboutSubtitle: 'Learn about my story and passion for technology',
-                aboutRole: 'Frontend Developer & Automation Specialist',
-                aboutLocation: 'Córdoba, Argentina',
-                aboutAge: '31 years old',
-                aboutExperience: '4+ years experience',
-                aboutStory1: 'I am Alejandro, a 31-year-old frontend developer located in Córdoba, Argentina. My journey in the world of technology began as a curiosity that quickly transformed into an overwhelming passion.',
-                aboutStory2: 'With 4 years of experience in frontend development, I have specialized in creating modern, intuitive and responsive user interfaces. My self-taught approach has allowed me to stay updated with the latest trends and technologies in the market.',
-                aboutStory3: 'What distinguishes me is my ability to combine multiple disciplines: frontend development, automation with Python, and cybersecurity knowledge. This unique combination allows me to create comprehensive solutions that go beyond visual design.',
-                aboutHighlight: 'My Unique Approach',
-                aboutHighlightText: 'I combine modern frontend with intelligent automation and security awareness to create comprehensive solutions that exceed expectations.',
-                skillsTitle: 'Technical Skills',
-                skillsSubtitle: 'Technologies and tools I master',
-                projectsTitle: 'My Projects',
-                projectsSubtitle: 'Completed projects and client work',
-                // Project translations
-                projectSeedvaultTitle: 'Seedvault',
-                projectSeedvaultDesc: 'Educational Bitcoin mining simulator with a modern and interactive interface. Allows users to experiment with cryptographic mining concepts, resource management, and investment strategies in a safe and controlled environment.',
-                projectAimsatsTitle: 'AIMSATS',
-                projectAimsatsDesc: 'Play-to-earn application that allows users to earn Bitcoin by playing innovative mini-games. Implements the Neural Link Protocol and is secured by Lightning Network for fast and secure transactions with satoshi rewards.',
-                projectVeterinariaTitle: 'Veterinary Clinic',
-                projectVeterinariaDesc: 'Professional website for veterinary clinic with modern and friendly design. Includes veterinary services, contact information, opening hours and facilities gallery.',
-                projectDaytonaTitle: 'Daytona Motos - Dealership',
-                projectDaytonaDesc: 'Complete website for motorcycle dealership developed with pure JavaScript, CSS and HTML. Includes motorcycle catalog, service information and contact form.',
-                projectViewDemo: 'View Demo',
-                projectViewSite: 'View Site',
-                projectInProduction: 'In Production',
-                projectCompleted: 'Project Completed',
-                contactTitle: 'Contact',
-                contactSubtitle: 'Have a project in mind? Let\'s talk',
-                contactFormTitle: 'Send Me a Message',
-                contactFormSubtitle: 'Fill out the form and I will respond as soon as possible',
+                subtitle: 'React, TypeScript and Python. Android mobile security. Córdoba, Argentina.',
+                description: 'Self-taught developer with 7 years building projects. I focus on building clear, useful web apps, and I also practice mobile security (Android) and traffic analysis in controlled environments. I use AI as a copilot, always reviewing every technical decision.',
+                cta1: 'View projects',
+                cta2: 'View GitHub',
+                aboutTag: 'About me',
+                aboutTitle: 'How I work',
+                aboutSubtitle: 'Web development and mobile security, with constant learning and a practical mindset.',
+                aboutRole: 'Frontend/Full-Stack Jr. Developer | Android Pentesting',
+                aboutLocation: '📍 Pilar, Córdoba, Argentina',
+                aboutAge: '💬 Telegram: @kafedev',
+                aboutExperience: '🛠️ 7 years learning and building projects',
+                aboutStory1: 'I\'m a self-taught developer from Córdoba, Argentina. I started during the pandemic with web development and gradually added backend, Python automation, and security. I like understanding how things work under the hood, not just making them "work".',
+                aboutStory2: 'Today I mainly work with React, Vite, JavaScript, and TypeScript. I also have experience using Supabase as a database for personal projects. In security I focus on Android and networks: traffic analysis, controlled MITM-style testing, and app review with tools like Frida and Objection.',
+                aboutStory3: 'I use AI (OpenCode and DeepSeek) as a copilot in my workflow. It helps me move faster, but I don\'t delegate judgment: I review code, test, and fix what doesn\'t make sense. I\'m looking for a team or clients that value consistency and solid work.',
+                aboutHighlight: 'My approach',
+                aboutHighlightText: 'Clear development + security mindset. I build, test, and review. AI boosts my speed, but I own the technical decisions.',
+                skillsTag: 'Skills',
+                skillsTitle: 'Tech and practice',
+                skillsSubtitle: 'Tools I use in real projects and security practice.',
+                skillsFrontend: 'Frontend',
+                skillsBackend: 'Backend & Automation',
+                skillsSecurity: 'Mobile & Network Security',
+                projectsTag: 'Projects',
+                projectsTitle: 'Selected work',
+                projectsSubtitle: 'Real projects: an app in progress and a website delivered to a real client.',
+                projectFlowdocTitle: 'FlowDoc — Mental health clinic management',
+                projectFlowdocDesc: 'A web app for clinic management, built by me. It includes local-AI assistance for professionals and encrypted data handling in the database. Built with React, Vite, TypeScript, and Tailwind. Work in progress (private repo).',
+                projectFlowdocStatus: 'In development',
+                projectPrivate: 'Private repo',
+                projectDaytonaTitle: 'Daytona Motos — Website for a real client',
+                projectDaytonaDesc: 'My first website delivered for a real business (a motorcycle dealership in Córdoba). I built it based on what the owners needed: catalog, clear sections, and direct contact. Static site with HTML, CSS, and JavaScript.',
+                projectViewSite: 'View site',
+                contactTag: 'Contact',
+                contactTitle: "Let's talk",
+                contactSubtitle: "If you're looking for someone consistent for web development or Android mobile security, message me.",
+                contactFormTitle: 'Send me a message',
+                contactFormSubtitle: 'I\'ll reply by email or Telegram.',
                 formName: 'Name',
                 formSubject: 'Subject',
                 formMessage: 'Message',
-                formSend: 'Send Message',
-                whatsapp: 'WhatsApp',
-                whatsappNumber: '+54 3572 597714',
-                whatsappDesc: 'Immediate response',
-                sectionTagPortfolio: 'Portfolio',
-                sectionTagExpertise: 'Expertise',
-                sectionTagGetInTouch: 'Get In Touch',
-                viewDemo: 'View Demo',
-                viewCode: 'View Code',
-                frontendTitle: 'Frontend',
-                backendTitle: 'Backend & Automation',
-                securityTitle: 'Security & Design',
-                // Animated roles
+                formSend: 'Send message',
+                telegramTitle: 'Telegram',
+                telegramDesc: '+54 351 375 7818',
+                emailTitle: 'Email',
+                emailDesc: 'Reply by email',
+                linkedinTitle: 'LinkedIn',
+                linkedinDesc: 'Professional profile',
                 roles: [
-                    'Frontend Developer',
-                    'React Specialist',
-                    'Automation Expert',
-                    'Security-Conscious Developer',
-                    'Python Enthusiast',
-                    'UI/UX Designer'
+                    'Frontend/Full-Stack Jr. Developer',
+                    'React · TypeScript · Vite',
+                    'Android pentesting (hands-on practice)',
+                    'Python automation',
+                    'AI as copilot, own judgment'
                 ]
             }
         };
 
         let currentLanguage = 'es';
-
-        function toggleLanguage() {
-            console.log('toggleLanguage called');
-            try {
-                currentLanguage = currentLanguage === 'es' ? 'en' : 'es';
-                console.log('Language changed to:', currentLanguage);
-                updateLanguage();
-                
-                // Update HTML lang attribute
-                document.documentElement.setAttribute('lang', currentLanguage);
-                
-                // Reset role animation
-                currentRoleIndex = 0;
-                currentCharIndex = 0;
-                isDeleting = false;
-            } catch (error) {
-                console.error('Error in toggleLanguage:', error);
-            }
-        }
+        let currentRoleIndex = 0;
+        let isDeleting = false;
+        let typingSpeed = 100;
 
         function updateLanguage() {
-            try {
-                const t = translations[currentLanguage];
-                if (!t) {
-                    console.error('No translations found for language:', currentLanguage);
-                    return;
-                }
-                
-                console.log('Updating language to:', currentLanguage);
-                
-                // Update header with error checking
-                const langElement = document.getElementById('current-lang-text');
-                const flagElement = document.getElementById('flag-icon');
-                if (langElement) {
-                    langElement.textContent = currentLanguage.toUpperCase();
-                }
-                if (flagElement) {
-                    flagElement.textContent = currentLanguage === 'es' ? '🇪🇸' : '🇬🇧';
-                }
-                
-                // Update hero section with error checking
-                const elements = [
-                    { selector: '.hero-greeting', text: t.greeting },
-                    { selector: '.hero-name', text: t.name },
-                    { selector: '.hero-subtitle', text: t.subtitle },
-                    { selector: '.hero-description', text: t.description }
-                ];
-                
-                elements.forEach(({ selector, text }) => {
-                    const element = document.querySelector(selector);
-                    if (element) {
-                        element.textContent = text;
-                    } else {
-                        console.warn('Element not found:', selector);
-                    }
-                });
-                
-                // Update buttons
-                const ctaButtons = document.querySelectorAll('.hero-cta .btn');
-                if (ctaButtons[0]) ctaButtons[0].textContent = t.cta1;
-                if (ctaButtons[1]) ctaButtons[1].textContent = t.cta2;
-                
-                // Update sections
-                updateSection('#about', {
-                    tag: t.sectionTagPortfolio,
-                    title: t.aboutTitle,
-                    subtitle: t.aboutSubtitle
-                });
-                
-                updateSection('#skills', {
-                    tag: t.sectionTagExpertise,
-                    title: t.skillsTitle,
-                    subtitle: t.skillsSubtitle
-                });
-                
-                updateSection('#projects', {
-                    tag: t.sectionTagPortfolio,
-                    title: t.projectsTitle,
-                    subtitle: t.projectsSubtitle
-                });
-                
-                // Update individual projects
-                updateProjects();
-                
-                updateSection('#contact', {
-                    tag: t.sectionTagGetInTouch,
-                    title: t.contactTitle,
-                    subtitle: t.contactSubtitle
-                });
-                
-                // Update About section personal info with unique selectors
-                const aboutRole = document.getElementById('about-role');
-                const aboutLocation = document.getElementById('about-location');
-                const aboutAge = document.getElementById('about-age');
-                const aboutExperience = document.getElementById('about-experience');
-                
-                if (aboutRole) aboutRole.textContent = t.aboutRole;
-                if (aboutLocation) aboutLocation.textContent = t.aboutLocation;
-                if (aboutAge) aboutAge.textContent = t.aboutAge;
-                if (aboutExperience) aboutExperience.textContent = t.aboutExperience;
-                
-                // Update About section description paragraphs with unique selectors
-                const aboutStory1 = document.getElementById('about-story-1');
-                const aboutStory2 = document.getElementById('about-story-2');
-                const aboutStory3 = document.getElementById('about-story-3');
-                
-                if (aboutStory1) aboutStory1.textContent = t.aboutStory1;
-                if (aboutStory2) aboutStory2.textContent = t.aboutStory2;
-                if (aboutStory3) aboutStory3.textContent = t.aboutStory3;
-                
-                // Update About highlight section with unique selectors
-                const aboutHighlightTitle = document.getElementById('about-highlight-title');
-                const aboutHighlightText = document.getElementById('about-highlight-text');
-                
-                if (aboutHighlightTitle) aboutHighlightTitle.textContent = t.aboutHighlight;
-                if (aboutHighlightText) aboutHighlightText.textContent = t.aboutHighlightText;
-                
-                // Update skills category titles with unique selectors
-                const frontendSkillTitle = document.getElementById('frontend-skill-title');
-                const backendSkillTitle = document.getElementById('backend-skill-title');
-                const securitySkillTitle = document.getElementById('security-skill-title');
-                
-                if (frontendSkillTitle) frontendSkillTitle.textContent = t.frontendTitle;
-                if (backendSkillTitle) backendSkillTitle.textContent = t.backendTitle;
-                if (securitySkillTitle) securitySkillTitle.textContent = t.securityTitle;
-                
-                // Update contact form
-                const contactFormTitle = document.querySelector('.contact-form h3');
-                if (contactFormTitle) contactFormTitle.textContent = t.contactFormTitle;
-                
-                const contactFormSubtitle = document.querySelector('.contact-form p');
-                if (contactFormSubtitle) contactFormSubtitle.textContent = t.contactFormSubtitle;
-                
-                // Update form labels
-                const formLabels = document.querySelectorAll('.form-group label');
-                if (formLabels[0]) formLabels[0].textContent = t.formName;
-                if (formLabels[1]) formLabels[1].textContent = t.formSubject;
-                if (formLabels[2]) formLabels[2].textContent = t.formMessage;
-                
-                const submitButton = document.getElementById('submit-text');
-                if (submitButton) submitButton.textContent = t.formSend;
-                
-                // Update contact info with unique selectors
-                const whatsappTitle = document.getElementById('whatsapp-title');
-                const whatsappDesc = document.getElementById('whatsapp-desc');
-                
-                if (whatsappTitle) whatsappTitle.textContent = t.whatsapp;
-                if (whatsappDesc) whatsappDesc.textContent = t.whatsappDesc;
-                
-                // Update project buttons
-                const projectButtons = document.querySelectorAll('.project-links .btn');
-                projectButtons.forEach((btn, index) => {
-                    if (index % 2 === 0) { // Demo buttons
-                        btn.textContent = t.viewDemo;
-                    } else { // Code buttons
-                        btn.textContent = t.viewCode;
-                    }
-                });
-                
-                // Update role animation with new language roles
-                updateRoleAnimations();
-                
-                console.log('Language update completed successfully');
-            } catch (error) {
-                console.error('Error in updateLanguage:', error);
-            }
+            const t = translations[currentLanguage];
+            document.documentElement.lang = currentLanguage;
+            const setText = (id, value) => { const el = document.getElementById(id); if (el) el.textContent = value; };
+
+            setText('hero-greeting', t.greeting);
+            setText('hero-subtitle', t.subtitle);
+            setText('hero-description', t.description);
+            setText('cta-projects', t.cta1);
+            const ctaGithub = document.getElementById('cta-github');
+            if (ctaGithub) { ctaGithub.textContent = t.cta2; ctaGithub.href = 'https://github.com/kafe1994'; }
+
+            setText('about-tag', t.aboutTag);
+            setText('about-title', t.aboutTitle);
+            setText('about-subtitle', t.aboutSubtitle);
+            setText('about-role', t.aboutRole);
+            setText('about-location', t.aboutLocation);
+            setText('about-age', t.aboutAge);
+            setText('about-experience', t.aboutExperience);
+            setText('about-story-1', t.aboutStory1);
+            setText('about-story-2', t.aboutStory2);
+            setText('about-story-3', t.aboutStory3);
+            setText('about-highlight-title', t.aboutHighlight);
+            setText('about-highlight-text', t.aboutHighlightText);
+
+            setText('skills-tag', t.skillsTag);
+            setText('skills-title', t.skillsTitle);
+            setText('skills-subtitle', t.skillsSubtitle);
+            setText('skills-frontend', t.skillsFrontend);
+            setText('skills-backend', t.skillsBackend);
+            setText('skills-security', t.skillsSecurity);
+
+            setText('projects-tag', t.projectsTag);
+            setText('projects-title', t.projectsTitle);
+            setText('projects-subtitle', t.projectsSubtitle);
+            setText('project-flowdoc-title', t.projectFlowdocTitle);
+            setText('project-flowdoc-desc', t.projectFlowdocDesc);
+            setText('project-flowdoc-status', t.projectFlowdocStatus);
+            setText('project-private', t.projectPrivate);
+            setText('project-daytona-title', t.projectDaytonaTitle);
+            setText('project-daytona-desc', t.projectDaytonaDesc);
+            setText('project-view-site', t.projectViewSite);
+
+            setText('contact-tag', t.contactTag);
+            setText('contact-title', t.contactTitle);
+            setText('contact-subtitle', t.contactSubtitle);
+            setText('contact-form-title', t.contactFormTitle);
+            setText('contact-form-subtitle', t.contactFormSubtitle);
+            setText('form-name-label', t.formName);
+            setText('form-subject-label', t.formSubject);
+            setText('form-message-label', t.formMessage);
+            setText('form-send-btn', t.formSend);
+            setText('telegram-title', t.telegramTitle);
+            setText('telegram-desc', t.telegramDesc);
+            setText('email-title', t.emailTitle);
+            setText('email-desc', t.emailDesc);
+            setText('linkedin-title', t.linkedinTitle);
+            setText('linkedin-desc', t.linkedinDesc);
         }
 
-        function updateProjects() {
-            try {
-                const t = translations[currentLanguage];
-                if (!t) {
-                    console.error('No translations found for language:', currentLanguage);
-                    return;
-                }
-                
-                console.log('Updating projects translation');
-                
-                // Get all project cards
-                const projectCards = document.querySelectorAll('.project-card');
-                
-                projectCards.forEach((card, index) => {
-                    const titleElement = card.querySelector('.project-title');
-                    const descElement = card.querySelector('.project-description');
-                    const buttons = card.querySelectorAll('.project-links .btn, .project-links .badge');
-                    
-                    // Update based on project index
-                    switch(index) {
-                        case 0: // Seedvault
-                            if (titleElement) titleElement.textContent = t.projectSeedvaultTitle;
-                            if (descElement) descElement.textContent = t.projectSeedvaultDesc;
-                            break;
-                        case 1: // AIMSATS
-                            if (titleElement) titleElement.textContent = t.projectAimsatsTitle;
-                            if (descElement) descElement.textContent = t.projectAimsatsDesc;
-                            break;
-                        case 2: // Clínica Veterinaria
-                            if (titleElement) titleElement.textContent = t.projectVeterinariaTitle;
-                            if (descElement) descElement.textContent = t.projectVeterinariaDesc;
-                            break;
-                        case 3: // Daytona Motos
-                            if (titleElement) titleElement.textContent = t.projectDaytonaTitle;
-                            if (descElement) descElement.textContent = t.projectDaytonaDesc;
-                            break;
-                    }
-                    
-                    // Update buttons and badges
-                    buttons.forEach(button => {
-                        if (button.classList.contains('btn')) {
-                            if (button.href.includes('daytonamotos')) {
-                                button.textContent = t.projectViewSite;
-                            } else {
-                                button.textContent = t.projectViewDemo;
-                            }
-                        } else if (button.classList.contains('badge')) {
-                            if (button.classList.contains('completed')) {
-                                button.textContent = t.projectCompleted;
-                            } else {
-                                button.textContent = t.projectInProduction;
-                            }
-                        }
-                    });
-                });
-                
-                console.log('Projects translation updated successfully');
-            } catch (error) {
-                console.error('Error in updateProjects:', error);
-            }
-        }
-        
-        function updateSection(sectionId, { tag, title, subtitle }) {
-            const section = document.querySelector(sectionId);
-            if (!section) {
-                console.warn('Section not found:', sectionId);
-                return;
-            }
-            
-            const sectionTag = section.querySelector('.section-tag');
-            if (sectionTag) sectionTag.textContent = tag;
-            
-            const sectionTitle = section.querySelector('.section-title');
-            if (sectionTitle) sectionTitle.textContent = title;
-            
-            const sectionSubtitle = section.querySelector('.section-subtitle');
-            if (sectionSubtitle) sectionSubtitle.textContent = subtitle;
+        function toggleLanguage() {
+            currentLanguage = currentLanguage === 'es' ? 'en' : 'es';
+            const langBtn = document.getElementById('lang-text');
+            if (langBtn) langBtn.textContent = currentLanguage === 'es' ? 'EN' : 'ES';
+            updateLanguage();
         }
 
-        // Role Animation
-        let currentRoleIndex = 0;
-        let currentCharIndex = 0;
-        let isDeleting = false;
-        
-        function updateRoleAnimations() {
-            // Reset role animation when language changes
-            currentRoleIndex = 0;
-            currentCharIndex = 0;
-            isDeleting = false;
-        }
-
-        function updateRole() {
-            const currentRoles = translations[currentLanguage].roles;
-            const currentRole = currentRoles[currentRoleIndex];
-            const roleElement = document.getElementById('animated-role');
-            const cursorElement = document.getElementById('typing-cursor');
-            
+        function typeRole() {
+            const t = translations[currentLanguage];
+            const roles = t.roles;
+            const typingElement = document.getElementById('typing-text');
+            if (!typingElement) return;
+            const currentRole = roles[currentRoleIndex];
             if (isDeleting) {
-                roleElement.textContent = currentRole.substring(0, currentCharIndex - 1);
-                currentCharIndex--;
+                typingElement.textContent = currentRole.substring(0, typingElement.textContent.length - 1);
+                typingSpeed = 50;
             } else {
-                roleElement.textContent = currentRole.substring(0, currentCharIndex + 1);
-                currentCharIndex++;
+                typingElement.textContent = currentRole.substring(0, typingElement.textContent.length + 1);
+                typingSpeed = 100;
             }
-
-            if (!isDeleting && currentCharIndex === currentRole.length) {
-                setTimeout(() => isDeleting = true, 2000);
-            } else if (isDeleting && currentCharIndex === 0) {
+            if (!isDeleting && typingElement.textContent === currentRole) {
+                typingSpeed = 2000;
+                isDeleting = true;
+            } else if (isDeleting && typingElement.textContent === '') {
                 isDeleting = false;
-                currentRoleIndex = (currentRoleIndex + 1) % currentRoles.length;
+                currentRoleIndex = (currentRoleIndex + 1) % roles.length;
+                typingSpeed = 500;
             }
-
-            const speed = isDeleting ? 50 : 100;
-            setTimeout(updateRole, speed);
+            setTimeout(typeRole, typingSpeed);
         }
 
-        // Scroll Animations
-        function animateOnScroll() {
-            const elements = document.querySelectorAll('.animate-on-scroll');
-            
-            elements.forEach(element => {
-                const elementTop = element.getBoundingClientRect().top;
-                const elementVisible = 150;
-                
-                if (elementTop < window.innerHeight - elementVisible) {
-                    element.classList.add('animated');
-                }
-            });
-        }
-
-        // Smooth Scrolling
         function smoothScroll(target) {
             const element = document.querySelector(target);
             if (element) {
-                element.scrollIntoView({
-                    behavior: 'smooth'
-                });
+                const headerHeight = document.querySelector('header').offsetHeight;
+                const targetPosition = element.offsetTop - headerHeight;
+                window.scrollTo({ top: targetPosition, behavior: 'smooth' });
             }
         }
 
-        // Form Handling
+        function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+
+        window.addEventListener('scroll', () => {
+            const scrollTop = document.getElementById('scrollTop');
+            if (scrollTop) {
+                if (window.pageYOffset > 300) scrollTop.classList.add('visible');
+                else scrollTop.classList.remove('visible');
+            }
+        });
+
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.animate-on-scroll');
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                if (elementTop < window.innerHeight - elementVisible) element.classList.add('animated');
+            });
+        }
+        window.addEventListener('scroll', animateOnScroll);
+
         function handleFormSubmit(event) {
             event.preventDefault();
-            
-            const form = event.target;
-            const formData = new FormData(form);
-            const data = Object.fromEntries(formData);
-            
-            // Validate required fields
-            if (!data.name || !data.subject || !data.message) {
-                showMessage('Por favor, completa todos los campos requeridos.', 'error');
-                return;
-            }
-            
-            // Show loading state
-            document.getElementById('submit-text').style.display = 'none';
-            document.getElementById('submit-loading').style.display = 'inline-block';
-            
-            // Create mailto link with form data
-            const emailAddress = 'ffrontend.master@gmail.com';
-            const subject = `[Portfolio] ${data.subject}`;
-            const body = `Nombre: ${data.name}\n\nAsunto: ${data.subject}\n\nMensaje:\n${data.message}`;
-            
-            const mailtoLink = `mailto:${emailAddress}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-            
-            // Open email client
+            const name = document.getElementById('name').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            const emailAddress = 'liendoalejandro94@gmail.com';
+            const emailSubject = `[Portfolio] ${subject} - ${name}`;
+            const emailBody = `Hola Alejandro,\n\nMi nombre es ${name}.\n\n${message}\n\n---\nEnviado desde tu portafolio web.`;
+            const mailtoLink = `mailto:${emailAddress}?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
             window.location.href = mailtoLink;
-            
-            // Simulate processing time
-            setTimeout(() => {
-                // Reset form
-                form.reset();
-                
-                // Show success message
-                const lang = currentLanguage === 'es' ? '¡Mensaje preparado para envío!' : 'Message ready to send!';
-                showMessage(lang, 'success');
-                
-                // Reset button
-                document.getElementById('submit-text').style.display = 'inline';
-                document.getElementById('submit-loading').style.display = 'none';
-            }, 1000);
+            alert(currentLanguage === 'es'
+                ? 'Se abrirá tu cliente de correo para enviar el mensaje. Si preferís, también podés escribirme por Telegram: @kafedev'
+                : 'Your email client will open to send the message. You can also reach me on Telegram: @kafedev');
+            document.getElementById('contactForm').reset();
         }
 
-        function showMessage(text, type) {
-            const messagesContainer = document.getElementById('form-messages');
-            const messageElement = document.createElement('div');
-            messageElement.className = type === 'success' ? 'success-message' : 'error-message';
-            messageElement.innerHTML = `
-                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                    ${type === 'success' ? 
-                        '<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>' :
-                        '<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>'
-                    }
-                </svg>
-                <span>${text}</span>
-            `;
-            
-            messagesContainer.appendChild(messageElement);
-            
-            // Remove message after 5 seconds
-            setTimeout(() => {
-                messageElement.remove();
-            }, 5000);
-        }
-
-        // Download CV Function
-        function downloadCV() {
-            // Redirect to curriculum page
-            window.open('https://curriculum-36c.pages.dev', '_blank');
-        }
-
-        // Scroll to Top
-        function scrollToTop() {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        }
-
-        // Scroll Events
-        window.addEventListener('scroll', () => {
-            // Update scroll animations
-            animateOnScroll();
-            
-            // Show/hide scroll to top button
-            const scrollTop = document.getElementById('scrollTop');
-            if (window.pageYOffset > 300) {
-                scrollTop.classList.add('show');
-            } else {
-                scrollTop.classList.remove('show');
-            }
-        });
-
-        // Show Unavailable Alert
-        function showUnavailableAlert(platform) {
-            const languageTexts = {
-                en: {
-                    title: `${platform} Unavailable`,
-                    message: `${platform} is currently not available. Please contact me through WhatsApp or email if you need to reach me.`,
-                    close: 'Close'
-                },
-                es: {
-                    title: `${platform} No Disponible`,
-                    message: `${platform} no está disponible actualmente. Por favor, contácteme por WhatsApp o correo si necesita comunicarse conmigo.`,
-                    close: 'Cerrar'
-                }
-            };
-            
-            const text = languageTexts[currentLanguage];
-            
-            // Create overlay
-            const overlay = document.createElement('div');
-            overlay.className = 'maintenance-overlay';
-            overlay.onclick = closeMaintenanceAlert;
-            
-            // Create alert
-            const alert = document.createElement('div');
-            alert.className = 'maintenance-alert';
-            alert.innerHTML = `
-                <h3>⚠️ ${text.title}</h3>
-                <p>No disponible. ${text.message}</p>
-                <button class="btn" onclick="closeMaintenanceAlert()">${text.close}</button>
-            `;
-            
-            document.body.appendChild(overlay);
-            document.body.appendChild(alert);
-        }
-
-        // Show Maintenance Alert
-        function showMaintenanceAlert(platform) {
-            const languageTexts = {
-                en: {
-                    title: `${platform} Under Maintenance`,
-                    message: `${platform} is currently under maintenance. Please check back later or contact me through other available channels.`,
-                    close: 'Close'
-                },
-                es: {
-                    title: `${platform} en Mantenimiento`,
-                    message: `${platform} está actualmente en mantenimiento. Por favor, vuelva a consultar más tarde o contácteme a través de otros canales disponibles.`,
-                    close: 'Cerrar'
-                }
-            };
-            
-            const text = languageTexts[currentLanguage];
-            
-            // Create overlay
-            const overlay = document.createElement('div');
-            overlay.className = 'maintenance-overlay';
-            overlay.onclick = closeMaintenanceAlert;
-            
-            // Create alert
-            const alert = document.createElement('div');
-            alert.className = 'maintenance-alert';
-            alert.innerHTML = `
-                <h3>🔧 ${text.title}</h3>
-                <p>${text.message}</p>
-                <button class="btn" onclick="closeMaintenanceAlert()">${text.close}</button>
-            `;
-            
-            document.body.appendChild(overlay);
-            document.body.appendChild(alert);
-        }
-        
-        function closeMaintenanceAlert() {
-            const overlay = document.querySelector('.maintenance-overlay');
-            const alert = document.querySelector('.maintenance-alert');
-            if (overlay) overlay.remove();
-            if (alert) alert.remove();
-        }
-        
-        // Initialize
         document.addEventListener('DOMContentLoaded', () => {
-            // Set initial language to Spanish
             updateLanguage();
-            
-            // Start role animation
-            setTimeout(updateRole, 1000);
-            
-            // Initial scroll animation check
+            setTimeout(typeRole, 1000);
             animateOnScroll();
-            
-            // Form submission
-            document.getElementById('contactForm').addEventListener('submit', handleFormSubmit);
-            
-            // Smooth scrolling for anchor links
+            const form = document.getElementById('contactForm');
+            if (form) form.addEventListener('submit', handleFormSubmit);
             document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 anchor.addEventListener('click', function (e) {
-                    e.preventDefault();
                     const target = this.getAttribute('href');
-                    if (target === '#') return;
-                    smoothScroll(target);
+                    if (!target || target === '#') return;
+                    const el = document.querySelector(target);
+                    if (el) { e.preventDefault(); smoothScroll(target); }
                 });
             });
         });
 
-        // Handle skill bars animation when skills section is visible
         function animateSkillBars() {
             const skillBars = document.querySelectorAll('.skill-progress');
             skillBars.forEach(bar => {
                 const width = bar.style.width;
                 bar.style.width = '0';
-                setTimeout(() => {
-                    bar.style.width = width;
-                }, 500);
+                setTimeout(() => { bar.style.width = width; }, 500);
             });
         }
-
-        // Trigger skill bar animation when skills section is in view
         const skillsSection = document.getElementById('skills');
         if (skillsSection) {
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        animateSkillBars();
-                        observer.unobserve(entry.target);
-                    }
+                    if (entry.isIntersecting) { animateSkillBars(); observer.unobserve(entry.target); }
                 });
             });
             observer.observe(skillsSection);
