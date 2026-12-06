@@ -1897,33 +1897,33 @@
             </div>
             
             <div class="contact-content">
-                <div class="contact-form">
+                                <div class="contact-form">
                     <h3 id="contact-form-title">Enviame un mensaje</h3>
-                    <p id="contact-form-subtitle">Completá el formulario y me llega directo a mi correo. Te respondo a la brevedad.</p>
+                    <p id="contact-form-subtitle">Complet? el formulario y me llega directo a mi correo. Te respondo a la brevedad.</p>
                     
-                    <form id="contactForm" action="https://formsubmit.co/liendoalejandro94@gmail.com" method="POST">
-                        <input type="hidden" name="_subject" id="form-hidden-subject" value="[Portfolio] Nuevo mensaje de contacto">
-                        <input type="hidden" name="_captcha" value="false">
-                        <input type="hidden" name="_template" value="table">
-                        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                    <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="921a0123-b49f-4aa6-97f8-dbc2ee84afd8">
+                        <input type="hidden" name="subject" id="form-hidden-subject" value="[Portfolio] Nuevo mensaje de contacto">
+                        <input type="hidden" name="from_name" value="Portfolio Alejandro Liendo">
+                        <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
                         <div class="form-group">
                             <label for="name" class="form-label" id="form-name-label">Nombre</label>
                             <input type="text" id="name" name="name" class="form-input" placeholder="Tu nombre" required>
                         </div>
 
                         <div class="form-group">
-                            <label for="email" class="form-label" id="form-email-label">Tu correo electrónico</label>
+                            <label for="email" class="form-label" id="form-email-label">Tu correo electr?nico</label>
                             <input type="email" id="email" name="email" class="form-input" placeholder="tunombre@correo.com" required>
                         </div>
                         
                         <div class="form-group">
                             <label for="subject" class="form-label" id="form-subject-label">Asunto</label>
-                            <input type="text" id="subject" name="subject" class="form-input" placeholder="Ej: Quiero probar FlowDoc / Propuesta laboral" required>
+                            <input type="text" id="subject" name="topic" class="form-input" placeholder="Ej: Quiero probar FlowDoc / Propuesta laboral" required>
                         </div>
                         
                         <div class="form-group">
                             <label for="message" class="form-label" id="form-message-label">Mensaje</label>
-                            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Contame en qué puedo ayudarte..." required></textarea>
+                            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Contame en qu? puedo ayudarte..." required></textarea>
                         </div>
                         
                         <button type="submit" class="btn btn-primary" id="form-send-btn" style="width: 100%;">
@@ -2264,60 +2264,53 @@
 
         async function handleFormSubmit(event) {
             event.preventDefault();
-            const form = event.target;
+            const form = document.getElementById('contactForm');
             const status = document.getElementById('form-status');
-            const btn = document.getElementById('form-send-btn');
+            const lang = getCurrentLanguage();
+            const t = (k) => (translations[lang] && translations[lang][k]) || translations.es[k] || '';
             const name = document.getElementById('name').value.trim();
             const email = document.getElementById('email').value.trim();
             const subject = document.getElementById('subject').value.trim();
             const message = document.getElementById('message').value.trim();
-            const endpoint = 'https://formsubmit.co/ajax/liendoalejandro94@gmail.com';
+            const endpoint = 'https://api.web3forms.com/submit';
 
             const setStatus = (type, html) => {
                 status.className = 'form-status ' + type;
                 status.innerHTML = html;
             };
 
-            btn.disabled = true;
-            btn.textContent = currentLanguage === 'es' ? 'Enviando...' : 'Sending...';
-            setStatus('show', currentLanguage === 'es' ? 'Enviando tu mensaje...' : 'Sending your message...');
+            const btn = document.getElementById('form-send-btn');
+            const original = btn ? btn.textContent : '';
+            if (btn) { btn.disabled = true; btn.textContent = t('form-sending'); }
+            setStatus('show', t('form-sending'));
 
             try {
-                const res = await fetch(endpoint, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                    body: JSON.stringify({
-                        name: name,
-                        email: email,
-                        subject: subject,
-                        message: message,
-                        _subject: `[Portfolio] ${subject} - ${name} (${email})`,
-                        _template: 'table',
-                        _captcha: 'false'
-                    })
-                });
+                const payload = new FormData(form);
+                payload.set('access_key', '921a0123-b49f-4aa6-97f8-dbc2ee84afd8');
+                payload.set('name', name);
+                payload.set('email', email);
+                payload.set('replyto', email);
+                payload.set('from_name', 'Portfolio CV - ' + name);
+                payload.set('subject', `[Portfolio] ${subject}`);
+                payload.set('message', `Nombre: ${name}\nCorreo: ${email}\nAsunto: ${subject}\n\nMensaje:\n${message}`);
+                const res = await fetch(endpoint, { method: 'POST', body: payload, headers: { 'Accept': 'application/json' } });
                 const data = await res.json().catch(() => ({}));
-                if (res.ok) {
-                    const first = (name.split(' ')[0] || '').trim();
-                    setStatus('success', currentLanguage === 'es'
-                        ? `?Gracias${first ? ', ' + first : ''}! Recib? tu mensaje y te voy a responder a la brevedad a <strong>${email}</strong>.`
-                        : `Thanks${first ? ', ' + first : ''}! I received your message and I'll get back to you soon at <strong>${email}</strong>.`);
+                if (res.ok && data.success) {
                     form.reset();
+                    setStatus('show success', t('form-success').replace('{email}', email));
                 } else {
                     throw new Error((data && data.message) || 'send failed');
                 }
             } catch (err) {
-                const mailto = `mailto:liendoalejandro94@gmail.com?subject=${encodeURIComponent('[Portfolio] ' + subject + ' - ' + name)}&body=${encodeURIComponent('Nombre: ' + name + '\nCorreo: ' + email + '\n\n' + message)}`;
-                setStatus('error', currentLanguage === 'es'
-                    ? `No se pudo enviar en este momento. Pod?s escribirme directo por <a href="${mailto}">correo</a> o por <a href="https://t.me/kafedev" target="_blank" rel="noopener noreferrer">Telegram</a>.`
-                    : `Couldn't send right now. You can email me directly at <a href="${mailto}">email</a> or on <a href="https://t.me/kafedev" target="_blank" rel="noopener noreferrer">Telegram</a>.`);
+                const mailto = `mailto:liendoalejandro94@gmail.com?subject=${encodeURIComponent('[Portfolio] ' + subject)}&body=${encodeURIComponent('Nombre: ' + name + '\nCorreo: ' + email + '\n\n' + message)}`;
+                const fallback = t('form-error').replace('{mailto}', mailto).replace('{tg}', 'https://t.me/kafedev');
+                setStatus('show error', fallback);
             } finally {
-                btn.disabled = false;
-                btn.textContent = translations[currentLanguage].formSend;
+                if (btn) { btn.disabled = false; btn.textContent = original; }
             }
         }
 
-        document.addEventListener('DOMContentLoaded'        document.addEventListener('DOMContentLoaded', () => {
+        document.addEventListener('DOMContentLoaded', () => {
             updateLanguage();
             setTimeout(typeRole, 1000);
             animateOnScroll();
